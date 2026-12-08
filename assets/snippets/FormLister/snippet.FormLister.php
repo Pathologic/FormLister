@@ -51,8 +51,9 @@ if (class_exists($classname) && is_a($classname, '\\FormLister\\Core', true)) {
         return $FormLister;
     }
 } else {
-    $modx->logEvent(0, 1, "Controller {$classname} is missing", 'FormLister');
+    throw new \Exception ("Controller {$classname} is missing");
 }
+
 $DLTemplate->setTemplatePath($templatePath)->setTemplateExtension($templateExtension);
 
 return $out;
