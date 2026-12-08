@@ -46,6 +46,10 @@ if (class_exists($classname) && is_a($classname, '\\FormLister\\Core', true)) {
     if (!is_null($FormLister->debug)) {
         $FormLister->debug->saveLog();
     }
+    if(isset($returnFLObject) && $returnFLObject) {
+
+        return $FormLister;
+    }
 } else {
     $modx->logEvent(0, 1, "Controller {$classname} is missing", 'FormLister');
 }

@@ -1,6 +1,7 @@
 ## History
 ### 1.22.0
 * [Enhancement] Turnstile Captcha
+* [Enhancement] Параметр returnFLObject, который возращает объект контроллера.
 
 ### 1.21.0
 * [Refactor] Ссылки для активации и проверки аккаунтов можно задавать текстом (для роутов в Evo 3).
